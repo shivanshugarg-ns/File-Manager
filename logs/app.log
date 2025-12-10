@@ -1,0 +1,31 @@
+2025-11-27 13:30:30,004 - Calling: list_dir args=() kwargs={}
+2025-11-27 13:30:30,005 - Finished: list_dir
+2025-11-27 13:38:05,339 - Calling: change_dir args=('/Users/shivanshu.garg',) kwargs={}
+2025-11-27 13:38:05,340 - Finished: change_dir
+2025-11-27 13:38:17,299 - Calling: create_file args=('sample.txt',) kwargs={}
+2025-11-27 13:38:17,300 - Finished: create_file
+2025-11-27 13:38:44,359 - Calling: rename args=('sample.txt', 'new_sample.txt') kwargs={}
+2025-11-27 13:38:44,360 - Finished: rename
+2025-11-27 13:38:54,390 - Calling: delete_file args=('sample.txt',) kwargs={}
+2025-11-27 14:14:32,613 - Calling: list_dir args=() kwargs={}
+2025-11-27 14:14:32,614 - Finished: list_dir
+2025-11-27 14:14:45,275 - Calling: change_dir args=('Users/Downloads',) kwargs={}
+2025-11-27 14:14:47,142 - Calling: list_dir args=() kwargs={}
+2025-11-27 14:14:47,144 - Finished: list_dir
+2025-11-27 14:15:44,389 - Calling: change_dir args=('Users',) kwargs={}
+2025-11-27 14:15:48,507 - Calling: list_dir args=() kwargs={}
+2025-11-27 14:15:48,509 - Finished: list_dir
+2025-11-27 14:15:53,927 - Calling: change_dir args=('Downloads',) kwargs={}
+2025-11-27 14:15:53,928 - Finished: change_dir
+2025-11-27 14:15:55,708 - Calling: list_dir args=() kwargs={}
+2025-11-27 14:15:55,711 - Finished: list_dir
+2025-11-27 14:16:14,777 - Calling: delete_file args=('monkeypox-detection-Vision-Transformer.ipynb',) kwargs={}
+2025-11-27 14:16:14,778 - Finished: delete_file
+2025-11-27 14:16:28,344 - Calling: list_dir args=() kwargs={}
+2025-11-27 14:16:28,345 - Finished: list_dir
+2025-11-27 14:16:41,342 - Calling: delete_file args=('monkey-pox-detection-basic-to-Advanced-CNN.ipynb',) kwargs={}
+2025-11-27 14:16:41,345 - Finished: delete_file
+2025-11-27 14:16:44,253 - Calling: list_dir args=() kwargs={}
+2025-11-27 14:16:44,255 - Finished: list_dir
+2025-11-27 14:17:58,945 - Calling: create_file args=('sample',) kwargs={}
+2025-11-27 14:17:58,946 - Finished: create_file
